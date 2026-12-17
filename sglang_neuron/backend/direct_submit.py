@@ -83,7 +83,7 @@ _SOURCES = {
     # the layer the direct submit replaces: self._get_executor()(*inputs)
     "NeuronOutputCode.__call__": "648a3daec1332acc054d6e0a4bdaca9f",
     # defines fallback_wrapper, the boxed function AOTAutograd calls: its AutoCompile checks and the eager fallback
-    "neuron_backend_fx_compiler": "1757e48221ab666f6919de4f1a622471",
+    "neuron_backend_fx_compiler": "1ce25daa8c5065b44dad2183f06c4a84",
 }
 _LOG_EVERY = 1000  # a step that takes the full path is logged at its first and every _LOG_EVERY-th occurrence
 
