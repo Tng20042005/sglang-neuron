@@ -14,6 +14,11 @@ dependencies = [
   "sglang",
 ]
 
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
 [project.entry-points."sglang.srt.platforms"]
 neuron = "sglang_neuron:activate"
 
